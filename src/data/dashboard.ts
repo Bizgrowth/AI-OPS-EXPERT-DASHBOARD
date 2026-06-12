@@ -123,5 +123,5 @@ export const systemNotes = [
   { label: 'Project CLAUDE.md files', status: 'ok', detail: '6 of 6 active projects' },
   { label: 'Global Commands', status: 'ok', detail: 'C:\\Users\\dnlsc\\.claude\\commands\\ (6 commands)' },
   { label: 'Pipeline Tracker', status: 'ok', detail: 'C:\\Users\\dnlsc\\.claude\\pipeline.md' },
-  { label: 'Dashboard', status: 'ok', detail: 'AI-OPS-EXPERT-DASHBOARD — building' },
+  { label: 'Dashboard', status: 'ok', detail: 'https://claudecodedashboard.netlify.app' },
 ];
