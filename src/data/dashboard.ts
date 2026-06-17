@@ -46,6 +46,7 @@ export const projects = [
   {
     name: 'AI OPS Expert Agents',
     path: 'D:\\Claude-Code\\Development\\AI_OPS_EXPERT_AGENTS',
+    vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\AI_OPS_EXPERT_AGENTS',
     description: 'Main consulting platform build',
     stack: 'FastAPI · Claude SDK · React',
     milestone: 'Milestone 2 — Layer 1 Skills',
@@ -55,6 +56,7 @@ export const projects = [
   {
     name: 'AI OPS Expert Dashboard',
     path: 'D:\\Claude-Code\\Development\\AI-OPS-EXPERT-DASHBOARD',
+    vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\AI-OPS-EXPERT-DASHBOARD',
     description: 'Command center dashboard — React static app',
     stack: 'React 18 · Vite · TypeScript · Tailwind v3',
     milestone: 'Phase 3 — Dashboard Build',
@@ -64,6 +66,7 @@ export const projects = [
   {
     name: 'Client Engagement App',
     path: 'D:\\Claude-Code\\Development\\Client Engagement App',
+    vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\Client%20Engagement%20App',
     description: 'Internal ops tool — proposals, SOPs, Notion sync',
     stack: 'React 19 · TypeScript · Anthropic SDK',
     milestone: 'Active',
@@ -73,6 +76,7 @@ export const projects = [
   {
     name: 'GHL-Agent',
     path: 'D:\\Claude-Code\\Development\\GHL-Agent',
+    vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\GHL-Agent',
     description: 'GoHighLevel setup agent for clients',
     stack: 'Python · Claude SDK · GHL API',
     milestone: 'Active',
@@ -82,6 +86,7 @@ export const projects = [
   {
     name: 'Nootens Presentation',
     path: 'D:\\Claude-Code\\Development\\Nootens Presentation',
+    vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\Nootens%20Presentation',
     description: 'Client app — Nootens Team',
     stack: 'React · Supabase · ElevenLabs',
     milestone: 'Active',
@@ -91,6 +96,7 @@ export const projects = [
   {
     name: 'Upwork Scraper',
     path: 'D:\\Claude-Code\\Development\\Upwork_Scraper',
+    vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\Upwork_Scraper',
     description: 'Daily job scraper + Claude scoring',
     stack: 'Python · Streamlit · Claude API',
     milestone: 'Active',

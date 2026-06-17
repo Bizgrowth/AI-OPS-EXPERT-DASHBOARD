@@ -8,7 +8,7 @@ export function ActiveProjects() {
       </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {projects.map((p, i) => (
-          <div key={i} className="border border-slate-800 rounded-lg p-3">
+          <a key={i} href={p.vscodeUrl} className="block border border-slate-800 rounded-lg p-3 hover:border-indigo-700 transition-colors">
             <div className="flex items-start justify-between gap-2">
               <div>
                 <p className="text-sm font-medium text-slate-200">{p.name}</p>
@@ -23,7 +23,7 @@ export function ActiveProjects() {
               <span className="text-slate-700">·</span>
               <span className="text-xs text-slate-400">{p.currentTask}</span>
             </div>
-          </div>
+          </a>
         ))}
       </div>
     </div>
