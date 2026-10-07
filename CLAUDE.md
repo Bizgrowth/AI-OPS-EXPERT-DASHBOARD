@@ -18,6 +18,11 @@ npm run build → verify no errors before pushing
 ## How to Deploy
 git push origin main → Netlify auto-deploys in ~30 seconds
 
+## Current Task
+Add VS Code deep links to project cards in `ActiveProjects.tsx`
+1. Add `vscodeUrl: 'vscode://file/D:\\Claude-Code\\Development\\[path]'` to each project in `src/data/dashboard.ts`
+2. Wrap project cards in `ActiveProjects.tsx` with `<a href={p.vscodeUrl}>` tags
+
 ## Rules
 - Never add live API calls — this is intentionally static
 - Tailwind v3 only — do NOT use v4 syntax
